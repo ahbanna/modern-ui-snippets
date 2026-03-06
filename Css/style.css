@@ -1,8 +1,77 @@
-/* ------------- Heartbeat Button ------------- */
-.order-btn {
+:root {
+  /* Font Family */
+  --font-hind-siliguri: "Hind Siliguri", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+  /* Background Colors */
+  --bg-blue: #251a3a;
+
+  /* Text Colors */
+  --text-white: #ffffff;
+
+  /* Font Size Scale */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --text-3xl: 36px;
+  --text-4xl: 42px;
+  --text-5xl: 52px;
+
+  /* Font Weight */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}
+
+.text-center {
+  text-align: center;
+}
+a {
+  text-decoration: none;
+}
+
+.section-heading {
+  text-align: center;
+  font-weight: 700;
+  font-size: 36px;
+  text-transform: capitalize;
+}
+
+/* Button section start */
+.button-area {
+  background-color: var(--bg-blue);
+  padding: 50px 0;
+  color: var(--text-white);
+  text-align: center;
+}
+.cta-wrapper {
+  text-align: center;
+  margin: 40px 0;
+}
+/* Button one start */
+.btn-one {
+  background: linear-gradient(to right, #f97316, #ec4899);
+  color: rgb(255, 255, 255);
+  padding: 12px 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 24px;
+}
+/* Button one end */
+
+/* Button two start */
+.btn-two {
   display: inline-block;
   background: #f97316;
-  color: #fff;
+  color: var(--text-white);
   padding: 14px 28px;
   font-size: 18px;
   font-weight: 600;
@@ -10,16 +79,9 @@
   border-radius: 6px;
   transition: all 0.3s ease;
 }
-
-.order-btn:hover {
+.btn-two:hover {
   background: #ea580c;
 }
-.cta-wrapper {
-  text-align: center;
-  margin: 40px 0;
-}
-
-/* heartbeat animation */
 .animate-heartbeat {
   animation: heartbeat 1.5s ease-in-out infinite;
 }
@@ -35,12 +97,13 @@
   }
 }
 
-/*  */
+/* Button two end */
 
+/*Bounce Button*/
 .animate-bounce {
-  animation: bounce-subtle 2s ease-in-out infinite;
+  animation: bounce 2s ease-in-out infinite;
 }
-@keyframes bounce-subtle {
+@keyframes bounce {
   0%,
   to {
     transform: translateY(0);
@@ -48,4 +111,205 @@
   50% {
     transform: translateY(-8px);
   }
+}
+
+/* Animate one */
+.btn01 {
+  animation: animate1 2s ease-in-out infinite;
+  animation-direction: alternate;
+}
+@keyframes animate1 {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(20px);
+  }
+}
+
+/*  */
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  color: #22c55e;
+  font-size: 30px;
+  text-shadow: 0 0 10px rgba(34, 197, 94, 0.8);
+  /* box-shadow: 0 0 10px rgba(34,197,94,0.8); */
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Get started now button */
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 30px;
+  border-radius: 100px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: linear-gradient(245deg, #551dff -77.04%, #d324a8 119.05%);
+  transition: all 0.4s ease;
+  font-size: 14px;
+  font-family: var(--font-roboto);
+}
+.cta-btn:hover {
+  background: linear-gradient(245deg, #d324a8 -67.04%, #551dff 129.05%);
+}
+
+.icon {
+  width: 16px;
+  overflow: hidden;
+}
+
+.icon i {
+  text-shadow: -20px 0 0 currentColor;
+  transition: transform 0.3s ease;
+}
+
+.cta-btn:hover i {
+  transform: translateX(20px);
+}
+
+/* Start Growing Today Button start */
+.theme-btn20 {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  padding: 19px 12px 19px 24px;
+  color: #000;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  z-index: 1;
+  background: #fff;
+  border-radius: 0px;
+  overflow: hidden;
+  border: none;
+  transition: all 0.4s;
+  margin-top: 20px;
+}
+.theme-btn20 .arrow1,
+.theme-btn20 .arrow2 {
+  display: inline-block;
+  transform: rotate(-45deg) translateX(0px);
+  font-size: 17px;
+  position: relative;
+  z-index: 2;
+}
+.theme-btn20 .arrow2 {
+  transform: translateY(-8px) rotate(-45deg) translateX(-52px);
+  transition: all 0.4s;
+  opacity: 0;
+}
+.theme-btn20 .arrow1 {
+  transition: all 0.4s;
+  opacity: 1;
+}
+.theme-btn20::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #000;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: 50% 100%;
+  transition-property: transform;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-out;
+  border-radius: 0px;
+}
+.theme-btn20:hover {
+  color: #fff;
+  transition: all 0.4s;
+}
+.theme-btn20:hover .arrow2 {
+  transform: translateY(-15px) rotate(-45deg) translateX(-21px);
+  transition: all 0.4s;
+  opacity: 1;
+}
+.theme-btn20:hover .arrow1 {
+  transition: all 0.4s;
+  transform: translateY(-7px) rotate(-45deg) translateX(45px);
+  opacity: 0;
+}
+.theme-btn20:hover::after {
+  transform: scaleX(1);
+  transition-timing-function: cubic-bezier(0.52, 1.64, 0.37, 0.66);
+  opacity: 1;
+}
+
+/* Start Growing Today Button end */
+
+/* Gradiend Text Area */
+.text-bangla {
+  font-family: var(--font-hind-siliguri);
+}
+.gradient-text-section {
+  background-color: var(--bg-blue);
+  padding: 50px 0;
+  margin-top: 30px;
+  color: var(--text-white);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(to right, #22d3ee, #818cf8, #c084fc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: var(--text-5xl);
+  text-align: center;
+
+  /* if we use any heading element instead of span */
+  /* display: inline-block; */
+}
+
+.bg-gradient-gold {
+  background: linear-gradient(to right, #fbbf24, #f59e0b, #d97706);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: var(--text-5xl);
+  text-align: center;
+}
+
+.bg-gradient-red-orange {
+  background: linear-gradient(to right, #ef4444, #f97316);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: var(--text-5xl);
+  text-align: center;
+}
+
+/*  */
+
+.border-box {
+  position: relative;
+  padding: 20px;
+  border-radius: 10px;
+  color: #000;
+}
+
+.border-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #22c55e, #059669);
+  filter: blur(40px);
+  opacity: 0.2;
+  z-index: -1;
 }
