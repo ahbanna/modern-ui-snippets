@@ -4,9 +4,12 @@
   --font-roboto: "Roboto", sans-serif;
   /* Background Colors */
   --bg-blue: #251a3a;
+  --bg-black: #000000;
+  --bg-while: #ffffff;
 
   /* Text Colors */
   --text-white: #ffffff;
+  --text-black: #000;
 
   /* Font Size Scale */
   --text-xs: 12px;
@@ -35,11 +38,12 @@ a {
   text-decoration: none;
 }
 
-.section-heading {
+.section-title {
   text-align: center;
   font-weight: 700;
   font-size: 36px;
   text-transform: capitalize;
+  font-family: var(--font-roboto);
 }
 
 /* Button section start */
@@ -53,33 +57,39 @@ a {
   text-align: center;
   margin: 40px 0;
 }
+.btn {
+  display: inline-block;
+  /* color: var(--text-white);
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px; */
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-family: var(--font-roboto);
+}
+
 /* Button one start */
-.btn-one {
+.btn-01 {
   background: linear-gradient(to right, #f97316, #ec4899);
   color: rgb(255, 255, 255);
   padding: 12px 25px;
   border: none;
-  font-size: 16px;
   cursor: pointer;
   border-radius: 50px;
   text-decoration: none;
-  font-size: 24px;
 }
 /* Button one end */
 
 /* Button two start */
-.btn-two {
-  display: inline-block;
-  background: #f97316;
-  color: var(--text-white);
+.btn-02 {
   padding: 14px 28px;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 600;
-  text-decoration: none;
   border-radius: 6px;
-  transition: all 0.3s ease;
+  color: var(--text-white);
 }
-.btn-two:hover {
+.btn-02:hover {
   background: #ea580c;
 }
 .animate-heartbeat {
@@ -99,7 +109,18 @@ a {
 
 /* Button two end */
 
-/*Bounce Button*/
+/*Button Three start*/
+.btn-03 {
+  background-color: #f86f22;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  color: var(--text-white);
+}
+.btn-03:hover {
+  background: green;
+}
 .animate-bounce {
   animation: bounce 2s ease-in-out infinite;
 }
@@ -113,12 +134,23 @@ a {
   }
 }
 
-/* Animate one */
-.btn01 {
-  animation: animate1 2s ease-in-out infinite;
+/* Button Four start */
+.btn-04 {
+  background-color: #818cf8;
+  color: var(--text-white);
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.btn-04:hover {
+  background: #ea580c;
+}
+.animate-bounce-02 {
+  animation: animate02 2s ease-in-out infinite;
   animation-direction: alternate;
 }
-@keyframes animate1 {
+@keyframes animate02 {
   0% {
     transform: translateY(0px);
   }
@@ -126,6 +158,7 @@ a {
     transform: translateY(20px);
   }
 }
+/* Button four end */
 
 /*  */
 .animate-pulse {
@@ -141,9 +174,9 @@ a {
     opacity: 0.5;
   }
 }
+/*  */
 
-/* Get started now button */
-
+/* Button Five (Get started now) start*/
 .cta-btn {
   display: inline-flex;
   align-items: center;
@@ -177,8 +210,8 @@ a {
   transform: translateX(20px);
 }
 
-/* Start Growing Today Button start */
-.theme-btn20 {
+/* Button six (Start growing) start */
+.btn-06 {
   position: relative;
   display: inline-block;
   text-align: center;
@@ -193,26 +226,25 @@ a {
   overflow: hidden;
   border: none;
   transition: all 0.4s;
-  margin-top: 20px;
 }
-.theme-btn20 .arrow1,
-.theme-btn20 .arrow2 {
+.btn-06 .arrow1,
+.btn-06 .arrow2 {
   display: inline-block;
   transform: rotate(-45deg) translateX(0px);
   font-size: 17px;
   position: relative;
   z-index: 2;
 }
-.theme-btn20 .arrow2 {
+.btn-06 .arrow2 {
   transform: translateY(-8px) rotate(-45deg) translateX(-52px);
   transition: all 0.4s;
   opacity: 0;
 }
-.theme-btn20 .arrow1 {
+.btn-06 .arrow1 {
   transition: all 0.4s;
   opacity: 1;
 }
-.theme-btn20::after {
+.btn-06::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -229,27 +261,347 @@ a {
   transition-timing-function: ease-out;
   border-radius: 0px;
 }
-.theme-btn20:hover {
+.btn-06:hover {
   color: #fff;
   transition: all 0.4s;
 }
-.theme-btn20:hover .arrow2 {
+.btn-06:hover .arrow2 {
   transform: translateY(-15px) rotate(-45deg) translateX(-21px);
   transition: all 0.4s;
   opacity: 1;
 }
-.theme-btn20:hover .arrow1 {
+.btn-06:hover .arrow1 {
   transition: all 0.4s;
   transform: translateY(-7px) rotate(-45deg) translateX(45px);
   opacity: 0;
 }
-.theme-btn20:hover::after {
+.btn-06:hover::after {
   transform: scaleX(1);
   transition-timing-function: cubic-bezier(0.52, 1.64, 0.37, 0.66);
   opacity: 1;
 }
 
-/* Start Growing Today Button end */
+/* Button six (Start growing) end */
+
+/* Button seven start */
+.btn-07 {
+  display: inline-block;
+  color: #fff;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  padding: 17px 22px 17px 22px;
+  border-radius: 52px;
+  background-color: #11819b;
+  transition: all 0.4s;
+  border: none;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+.btn-07::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: auto;
+  right: 0;
+  height: 100%;
+  width: 0%;
+  background-color: #000;
+  border-radius: 25px;
+  z-index: -1;
+  transition: all 0.4s;
+  animation-timing-function: linear;
+}
+.btn-07:hover {
+  color: #fff;
+  transition: all 0.4s;
+  transform: translateY(-5px);
+}
+.btn-07:hover::after {
+  transition: all 0.4s;
+  width: 100%;
+  left: 0;
+  right: auto;
+  animation-timing-function: linear;
+}
+
+/* Button seven end */
+
+/* Button 08 start */
+.btn-08 {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+  border: none;
+  outline: none !important;
+  background-color: #f8ce69;
+  color: var(--text-black);
+  letter-spacing: 0px;
+  transition: 500ms;
+  overflow: hidden;
+  border-radius: 111px;
+  padding: 18px 8px 18px 24px;
+  z-index: 2;
+  position: relative;
+  transition: all ease 0.3s;
+  text-align: center;
+  text-decoration: none;
+  font-family: var(--font-roboto);
+}
+.btn-08 .arrow1,
+.btn-08 .arrow2 {
+  display: inline-block;
+  transform: rotate(-45deg) translateX(0px);
+  font-size: 17px;
+  position: relative;
+  z-index: 2;
+}
+.btn-08 .arrow2 {
+  transform: translateY(-8px) rotate(-45deg) translateX(-52px);
+  transition: all 0.4s;
+  opacity: 0;
+}
+.btn-08 .arrow1 {
+  transition: all 0.4s;
+  opacity: 1;
+}
+.btn-08:hover .arrow2 {
+  transform: translateY(-15px) rotate(-45deg) translateX(-21px);
+  transition: all 0.4s;
+  opacity: 1;
+}
+.btn-08:hover .arrow1 {
+  transition: all 0.4s;
+  transform: translateY(-7px) rotate(-45deg) translateX(45px);
+  opacity: 0;
+}
+.btn-08:hover {
+  color: var(--text-white);
+}
+
+.btn-08__text {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-08__shape {
+  display: inline-block;
+  position: absolute;
+  width: 25%;
+  height: 100%;
+  background: var(--bg-black);
+  transform: translateY(150%);
+  border-radius: 50%;
+  left: calc((var(--b) - 1) * 25%);
+  transition: 0.5s;
+  transition-delay: calc((var(--b) - 1) * 0.1s);
+  z-index: 1;
+  color: var(--text-white);
+}
+
+.btn-08__shape:nth-child(1) {
+  --b: 1;
+}
+
+.btn-08__shape:nth-child(2) {
+  --b: 2;
+}
+
+.btn-08__shape:nth-child(3) {
+  --b: 3;
+}
+
+.btn-08__shape:nth-child(4) {
+  --b: 4;
+}
+
+.btn-08:hover .btn-08__shape {
+  transform: translateY(0) scale(2);
+  -moz-transform: translateY(0) scale(2);
+  -moz-transform: translateY(0) scale(2);
+  color: var(--text-white);
+}
+
+/* Button 08 end */
+
+/* Button 09 start */
+.btn-09 {
+  display: inline-block;
+  color: var(--text-black);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+  padding: 17px 24px;
+  border-radius: 111px;
+  background-color: #adff1c;
+  transition: all 0.4s;
+  border: none;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+.btn-09::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -1px;
+  height: 100%;
+  width: 104%;
+  background-color: var(--bg-black);
+  z-index: -1;
+  transform: rotateY(90deg);
+  transition: all 0.4s;
+  animation-timing-function: linear;
+  border-radius: 111px;
+}
+.btn-09:hover {
+  color: var(--text-white);
+  transition: all 0.4s;
+  transform: translateY(-5px);
+}
+.btn-09:hover::after {
+  transform: rotateY(0deg);
+  transition: all 0.4s;
+  animation-timing-function: linear;
+}
+
+/* Button 09 end */
+
+/* Button 10 start */
+.btn-10 {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  padding: 18px 12px 18px 24px;
+  color: var(--text-white);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  z-index: 1;
+  background: #2cbca5;
+  border-radius: 111px;
+  overflow: hidden;
+  border: none;
+}
+.btn-10 .arrow1,
+.btn-10 .arrow2 {
+  display: inline-block;
+  transform: rotate(-45deg) translateX(0px);
+  font-size: 17px;
+  position: relative;
+  z-index: 2;
+}
+.btn-10 .arrow2 {
+  transform: translateY(-8px) rotate(-45deg) translateX(-52px);
+  transition: all 0.4s;
+  opacity: 0;
+}
+.btn-10 .arrow1 {
+  transition: all 0.4s;
+  opacity: 1;
+}
+.btn-10::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--bg-black);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: 50% 100%;
+  transition-property: transform;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-out;
+  border-radius: 111px;
+}
+.btn-10:hover {
+  color: var(--text-white);
+}
+.btn-10:hover .arrow2 {
+  transform: translateY(-15px) rotate(-45deg) translateX(-21px);
+  transition: all 0.4s;
+  opacity: 1;
+}
+.btn-10:hover .arrow1 {
+  transition: all 0.4s;
+  transform: translateY(-7px) rotate(-45deg) translateX(45px);
+  opacity: 0;
+}
+.btn-10:hover::after {
+  transform: scaleX(1);
+  transition-timing-function: cubic-bezier(0.52, 1.64, 0.37, 0.66);
+  opacity: 1;
+}
+/* Button 10 end */
+
+/* Button 11 start */
+.btn-11 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  border: 1px solid #000;
+  border-radius: 50px;
+  padding: 8px 12px 8px 25px;
+  letter-spacing: -1px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  z-index: 1;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-while);
+}
+
+.btn-11:hover {
+  border-color: transparent;
+  color: #fff;
+}
+
+.btn-11::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 50px;
+  background: linear-gradient(
+    234.5deg,
+    #ffd190 22.65%,
+    #ff5599 76.31%,
+    #ff14cc 90.61%
+  );
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.btn-11:hover::before {
+  opacity: 1;
+}
+
+.btn-11 .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #000;
+  transition: all 0.3s ease-in-out;
+  margin-left: 24px;
+}
+
+/* Button 11 end */
 
 /* Gradiend Text Area */
 .text-bangla {
@@ -313,3 +665,29 @@ a {
   opacity: 0.2;
   z-index: -1;
 }
+
+/* Title and subtitle start */
+.title-subtitle-area {
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* subtitle 01 start */
+.sub-title-01 {
+  -webkit-text-stroke: 1px;
+  -webkit-text-stroke-color: rgba(187, 187, 187, 0.432);
+  font-family: Outfit;
+  font-size: 96px;
+  color: transparent;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 96px;
+  text-transform: uppercase;
+  display: inline-block;
+  position: relative;
+  bottom: -48px;
+  z-index: -1;
+  text-align: center;
+}
+/* subtitle 01 end */
+/* Title and subtitle end */
