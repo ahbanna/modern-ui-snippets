@@ -1,0 +1,62 @@
+/* Animation 01 */
+.animation-01 {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+
+  /* appropriate for baloon moving from below to top */
+  /* top: 120%;
+  animation: climbUp 5s linear infinite; */
+
+  animation: climbDown 30s linear infinite;
+  animation: waveAnimation 10s linear infinite;
+  animation: spinAnimation 10s linear infinite;
+  animation: circularRotation 15s linear infinite;
+
+  /* appropriate for star icon  */
+  animation: scalUp 20s linear infinite;
+}
+@keyframes climbUp {
+  100% {
+    top: -20%;
+  }
+}
+
+@keyframes climbDown {
+  100% {
+    top: 120%;
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes waveAnimation {
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes spinAnimation {
+  0% {
+    transform: rotateX(-20deg) rotateY(0deg);
+  }
+
+  75% {
+    transform: rotateX(-20deg) rotateY(360deg);
+  }
+
+  100% {
+    transform: rotateX(-20deg) rotateY(360deg);
+  }
+}
+
+@keyframes circularRotation {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scalUp {
+  50% {
+    transform: scale(0) rotate(-360deg);
+  }
+}
