@@ -13,12 +13,50 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <!-- <script src="https://cdn.tailwindcss.com"></script> -->
   <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
 <body>
 
-  <h1>UI Library Components</h1>
+  <section>
+    <div id="banner" class="banner-area"
+      style="background-image: url('https://foxpixel.vercel.app/agiletech/demo-landing/img/01.png');">
+      <div class="banner-animate-image"
+        style="background-image: url(https://foxpixel.vercel.app/agiletech/demo-landing/img/00.png); left: -0.291444%; top: -1.89984%;">
+      </div>
+      <div class="sidebar-links">
+        <a class="btn btn-white" href="#">
+          <i class="fa fa-cart-arrow-down"></i>Add To Cart
+        </a>
+        <a class="btn btn-white" href="#">
+          <i class="fa fa-cog"></i>Demo Link
+        </a>
+      </div>
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xl-8 col-lg-9 justify-content-center align-items-center ">
+            <div class="banner-inner text-center">
+              <h6>Pixel-perfect design</h6>
+              <h1>AglieTech - Trendy &amp; Powerful Django Template</h1>
+              <div class="element">
+                <span> Awesome 15+ Homes</span>
+                <span> Header &amp; Footer unique</span>
+                <span> Fully Responsive </span>
+                <span> Contact Form </span>
+              </div>
+              <div class="btn-area mt-5">
+                <a class="btn btn-base page-scroll" href="#demo">Check Demos</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- Button section start-->
   <div class="button-area">
     <h2 class="section-title">Button area</h2>
@@ -223,6 +261,23 @@
     </div>
     <!-- Button 21 end -->
 
+    <!-- Button 22 start -->
+    <div class="cta-wrapper">
+      <a class="btn btn-22" href="#demo">Button 22</a>
+    </div>
+    <!-- Button 22 end -->
+
+    <!-- Button 23 start -->
+    <div class="cat-wrapper">
+      <a class="btn btn-23" href="about.html">Button 23</a>
+    </div>
+    <!-- Button 23 end -->
+    <!-- Button 24 start -->
+    <div class="cta-wrapper">
+      <button type="submit" aria-label="Submit Now" class="sppb-btn sppb-btn-primary sppb-btn-rounded"><i class="fa"
+          aria-hidden="true"></i>Submit Now</button>
+    </div>
+    <!-- Button 24 start -->
   </div>
   <!-- Button section end-->
 
@@ -236,9 +291,12 @@
 
     <span class="hand-wave-animate">🖐️</span>
 
-    <span class="animation-01 position-absolute">
+    <span class="animation-01">
       <img src="images/icon/pencil-sun.png" alt="Cartoon image">
     </span>
+    <br>
+    <span class="icon-01"><img src="https://foxpixel.vercel.app/agiletech/agiletech/assets/img/icon/37.svg" alt=""
+        srcset=""></span>
 
   </div>
   <!-- Icon section end -->
@@ -261,17 +319,34 @@
   <!-- Gradient text end -->
 
   <!-- Title and subtitle start -->
-  <div class="title-subtitle-area">
-    <h2 class="section-title">Title and subtitle</h2>
+  <section class="title-subtitle-area">
+    <h2 class="section-title text-center">Title and subtitle</h2>
 
-    <h2 class="title title-01">T01- Powerful Features To Boost <span class="text-line"> Productivity</span>
-    </h2>
+    <div class="container">
+      <div class="row text-center">
+
+        <div class="col-12">
+          <h2 class="title title-01">
+            T01- Powerful Features To Boost
+            <span class="text-line">Productivity</span>
+          </h2>
+        </div>
+
+        <div class="col-12 hero-text">
+          <h2 class="title title-02">T02- Looking to hire a <span>vehicle?</span></h2>
+        </div>
+
+        <div class="col-12">
+          <span class="sub-title-01">S01- Start Today</span>
+        </div>
 
 
-    <div>
-      <span class="sub-title-01">S01- Start Today</span>
+
+      </div>
     </div>
-  </div>
+  </section>
+
+
 
   <!-- Title and subtitle end -->
 
@@ -289,6 +364,9 @@
     <p>Developed with ❤️ By <a href="https://ahbanna.netlify.app/" class="dev-name" target="_blank">Hasanul Banna</a>
     </p>
   </div>
+
+
+
 </body>
 
 </html>
